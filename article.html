@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>What Happens to Your Passkey When You Lose Your Phone? | Malaika Muhammad</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header wrap">
+    <a class="wordmark" href="index.html">Malaika Muhammad</a>
+    <nav aria-label="Main"><a href="index.html#work">Selected work</a><a href="article.html" aria-current="page">Article</a></nav>
+  </header>
+  <main id="main" class="wrap article-wrap">
+    <article class="article">
+      <p class="eyebrow">Opinion article</p>
+      <h1>What happens to your passkey when you lose your phone?</h1>
+      <p class="byline">Malaika Muhammad</p>
+      <p>I think universities should try passkeys, but I would judge the rollout by what happens when a student loses their phone. Imagine it is late on a Sunday, an assignment is due, and the campus portal asks you to approve a sign-in on a device you no longer have. The university can say its new login is fast, and on most days it might be. The question I care about is whether a student with one device, a deadline, and no easy way to get to campus can still get back in.</p>
+
+      <p>Working at the RowanCard Office is part of why I find this interesting. A campus card and a passkey are different technologies, but the service question sounds familiar. When somebody loses the thing they use to prove who they are, what should the office do next? The university needs a process that an actual student can complete. It also needs a process staff can apply consistently when they have never met that student before.</p>
+
+      <h2>Recovery starts before a phone goes missing</h2>
+      <p>A passkey uses cryptographic credentials to let a person sign in without typing a reusable password. Some passkeys are tied to an authenticator. Others can sync through a provider so they can be used on more than one device. That difference becomes important when the only device a student normally uses is unavailable. Even a person who signs in successfully every day might have no idea whether their passkey is backed up or what they will need to restore it. <a href="#islam">[2]</a></p>
+
+      <p>Leona Lassak and her coauthors interviewed 28 people connected to passwordless authentication, including security leaders, authentication managers, and FIDO2 experts. Account recovery was one of the barriers they found, alongside issues such as implementation friction and organizational requirements. Interviews are useful here because a rollout is partly a problem of who has to do what when something goes wrong. The evidence I still want is campus-specific. The study’s participants can explain why organizations hesitate, but their interviews do not tell us how long a commuter student would wait to recover a university account on a weekend. <a href="#lassak">[1]</a></p>
+
+      <p>My first change would be to make recovery visible during enrollment. After a student creates a passkey, the portal should tell them where it lives and give them a way to check whether they have a second route. A student with a laptop and a phone could try signing in from the laptop. A student with one device should be able to see what support will ask for and when that support is available. I would offer a short practice check while the student still has access. A green check mark next to “Passkey added” tells me enrollment worked. It tells me very little about whether I can recover next month.</p>
+
+      <h2>What cloud sync solves, and what still needs an answer</h2>
+      <p>Cloud sync is appealing because a backup can spare the student a trip to a help desk. Mazharul Islam and colleagues examine a different side of that convenience. Their paper studies what happens if the service managing passkey backups is compromised and proposes a way for websites to detect attempted use of compromised passkeys. The paper addresses a particular technical threat. It does not measure whether people stranded without their usual phones can restore their accounts under time pressure. I would treat those as separate questions when deciding whether a university rollout is ready. <a href="#islam">[2]</a></p>
+
+      <p>There is also a basic dependency a university cannot wish away. A student who depends on sync must still get into the account that syncs the passkey. If that account is hard to recover, the university has moved part of the problem to another service. I would make synced passkeys an option and keep a university-supported route for people who are unable to use them. The instructions for contacting support should be reachable from a public page. A recovery guide hidden behind the login is useless to the person who needs it.</p>
+
+      <p>Adding a second route brings its own risk. If a staff member can restore access too casually, the recovery process can undermine a careful login design. If the process assumes everyone can visit the office with a particular device, legitimate users can get stranded. The balance I would choose is a documented process that checks identity, records the decision, and gives staff a way to escalate unclear cases. Universities should explain the process in plain language so students know what will happen and staff do not have to improvise.</p>
+
+      <h2>Measure the bad day</h2>
+      <p>Louis Jannett and colleagues examined 872 websites with passkeys and found meaningful differences in how users could add or delete them. I take that as a reason to test an actual product workflow before trusting the label “supports passkeys.” For a university, I would test adding a new device, removing an old one, and recovering when the old device is gone. Those actions are easy to skip in a demo where every test phone belongs to the person running it. <a href="#jannett">[3]</a></p>
+
+      <p>I would start with volunteer students and test accounts. Give each participant a realistic task: submit a practice assignment after losing access to their usual device. Compare a setup that only confirms passkey enrollment with one that asks students to practice a recovery route. Include students who use a single device and students who commute. Record whether they get back in, how long it takes, whether they reach a staff member, and where they get stuck. Ask them afterward to explain which account they had to recover first. Their answers could tell us more about confusing instructions than the completion time alone.</p>
+
+      <p>I would also have help-desk staff work through scripted test cases. Some should be straightforward. Others should ask staff to decide that more verification is needed. I would measure how often staff agree about what to do and how much time a difficult case takes. A faster process is attractive, but a quick decision with inconsistent verification is a poor trade. Results could also reveal a staffing problem. If almost every one-device student needs a person, the help desk needs to know that before the service goes live.</p>
+
+      <p>My recommendation is a small pilot with recovery tested from the beginning. I would expand it if students could recover without relying on equipment they never had and staff could handle unusual cases consistently. I would pause it if a predictable group of students kept getting stranded. I like the idea of signing in without another password to remember. What would convince me to recommend it across a campus is seeing a student lose their phone and still have a clear, workable way back in.</p>
+
+      <h2>Papers cited</h2>
+      <ol class="sources">
+        <li id="lassak">Leona Lassak, Elleen Pan, Blase Ur, and Maximilian Golla. <a href="https://www.usenix.org/conference/usenixsecurity24/presentation/lassak">Why Aren’t We Using Passkeys? Obstacles Companies Face Deploying FIDO2 Passwordless Authentication</a>. USENIX Security, 2024.</li>
+        <li id="islam">Mazharul Islam, Sunpreet S. Arora, Rahul Chatterjee, and Ke Coby Wang. <a href="https://www.usenix.org/system/files/conference/usenixsecurity25/sec25cycle1-prepub-215-islam.pdf">Detecting Compromise of Passkey Storage on the Cloud</a>. USENIX Security, 2025.</li>
+        <li id="jannett">Louis Jannett, Andreas Mayer, Maximilian Westers, Vladislav Mladenov, Christian Mainka, and Jörg Schwenk. <a href="https://www.usenix.org/conference/usenixsecurity26/presentation/jannett">The State of Passkeys: Studying the Adoption and Security of Passkeys on the Web</a>. USENIX Security, 2026.</li>
+      </ol>
+    </article>
+  </main>
+  <footer class="site-footer wrap"><p>Malaika Muhammad</p><a href="index.html">Back to portfolio</a></footer>
+</body>
+</html>
